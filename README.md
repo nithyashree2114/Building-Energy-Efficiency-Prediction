@@ -70,6 +70,7 @@ From the results, Decision Tree Regression performed better than Linear Regressi
 7. Conclusion
 
 Through this project, I learned how to use machine learning to predict the heating and cooling loads of buildings. I also understood how different building features are related to energy requirements.
+The two models were compared using the overall MAE, MSE, RMSE and R² scores for both output variables.
 After comparing the two models, I found that Decision Tree Regression gave better predictions for this dataset. I also learned how to check feature importance, save a trained model and use it to make new predictions.
 
 8. Project Files
@@ -78,6 +79,3 @@ After comparing the two models, I found that Decision Tree Regression gave bette
 - `ENB2012_data.xlsx` – Dataset used in the project.
 - `energy_efficiency_model(2).pkl` – Saved machine learning model.
 - `README.md` – Project description and documentation.
-
-9. Model File
-The trained model is saved in a .pkl file. I used Joblib to save the model so that it can be loaded and used to predict the heating and cooling loads of new buildings.
