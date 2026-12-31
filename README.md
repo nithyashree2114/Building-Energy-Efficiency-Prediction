@@ -74,7 +74,7 @@ After comparing the two models, I found that Decision Tree Regression gave bette
 
 8. Project Files
 
-- `Untitled0.ipynb` – Notebook containing the project code and analysis.
+- `energy_efficiency.ipynb` – Notebook containing the project code and analysis.
 - `ENB2012_data.xlsx` – Dataset used in the project.
 - `energy_efficiency_model.pkl` – Saved machine learning model.
 - `README.md` – Project description and documentation.
